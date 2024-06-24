@@ -1,6 +1,7 @@
 <p><img src="https://github.com/playfultechnology/node-redscape/blob/master/Documentation/node-redscape_logo.png" alt="Node-REDscape logo"></p>
 <ul>
   <li><a href="https://github.com/playfultechnology/propcontrol/wiki">Home</a></li>
+  <li><a href="https://github.com/playfultechnology/node-redscape/wiki/Configuring-Mosquitto-MQTT-server">Configuring Mosquitto MQTT Server</a></li>
   <li>Video Displays
     <ul>
       <li><a href="https://github.com/playfultechnology/node-redscape/wiki/Creating-a-full-screen-in-game-display">Full-screen video display</a></li>
