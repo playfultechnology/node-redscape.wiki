@@ -13,15 +13,20 @@ You will be prompted to enter the password for that user
 
 Now, we need to make some changes to the mosquitto.conf file.
 * Add a listener for incoming remote connections on port 1883:
+
 `listener 1883`
 * Specify that the server should check the credentials of any incoming connections against the password file we just created:
+
 `password_file passwd.lst`
 
 Now, we launch mosquitto (in verbose mode) using the modified config file, as follows:
+
 `mosquitto -v -c mosquitto.conf`
 
 Be sure that any client publishing or subscribing to the service supplies appropriate credentials as listed in the passwd.lst file, e.g.:
+
 `mosquitto_sub -u username -P password -h 192.168.1.52 -t #`
-`mosquitto_pub -u username -P password -h 192.168.1.52 -m "Hi!" -t "FromDevice/2"
+
+`mosquitto_pub -u username -P password -h 192.168.1.52 -m "Hi!" -t "FromDevice/2"`
 
 
