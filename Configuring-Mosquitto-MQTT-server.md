@@ -49,8 +49,16 @@ Be sure that any client publishing or subscribing to the service supplies approp
 
 ## The CONVENIENT way
 1. Rather than specifying user credentials, we can lower the security level by allowing any anonymous clients to connect to ou MQTT server. This is ok for a private network, but not for a public facing server!
+Make the following change to the mosquitto.conf file.
 
 ```
 allow_anonymous true
 ```
 (line 532)
+
+2. Add a listener for incoming remote connections on port 1883:
+
+```
+listener 1883
+```
+(line 234)
